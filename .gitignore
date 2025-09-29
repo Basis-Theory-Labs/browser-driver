@@ -1,0 +1,13 @@
+.idea
+node_modules
+yarn-error.log
+*.log
+.DS_Store
+dist
+coverage
+.env
+*.tfvars
+tf/.terraform
+*.tfstate
+*.tfstate.*
+.terraform/

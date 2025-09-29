@@ -1,0 +1,6 @@
+##### BASIS_THEORY
+BT_API_URL = "https://api.basistheory.com"
+BT_MANAGEMENT_API_KEY = "key_prod_us_mgt_..."
+
+##### VENDORS
+EVERNOTE_ENCRYPTION_KEY = ""
